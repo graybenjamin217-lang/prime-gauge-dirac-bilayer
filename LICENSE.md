@@ -5,7 +5,7 @@
 **Licensor:** Benjamin Edward Gray (Independent Researcher, Missouri, USA)  
 **Contact / Commercial Inquiries:** `graybenjamin217@gmail.com`  
 **Repository:** `https://github.com/graybenjamin217-lang/prime-gauge-dirac-bilayer`  
-**Preprint DOI:** `https://doi.org/10.5281/zenodo.<PAPER_5_ZENODO_DOI>`
+**Preprint DOI:** `https://doi.org/10.5281/zenodo.24964003`
 
 ## Scope of Dual Licensing
 
