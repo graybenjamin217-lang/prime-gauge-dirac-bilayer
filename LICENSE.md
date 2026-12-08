@@ -10,7 +10,7 @@
 ## Scope of Dual Licensing
 
 * **Source Code (`*.py` and verification scripts):** Licensed under the **PolyForm Noncommercial License 1.0.0** (full text below).
-* **Manuscript, Documentation, and Figures (`*.md`, `*.pdf`):** Licensed under the **Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0)** (`https://creativecommons.org/licenses/by-nc/4.0/`).
+* **Manuscript, Documentation, and Figures (`*.md`, `*.pdf`):** Licensed under the **Creative Commons Attribution 4.0 International License (CC BY 4.0)** (`https://creativecommons.org/licenses/by/4.0/`).
 
 All commercial rights are reserved by the author. For commercial licensing inquiries, contact `graybenjamin217@gmail.com`.
 
