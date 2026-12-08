@@ -1,4 +1,4 @@
-# License — Paper 5 Companion Repository
+# License — Companion Repository
 
 **Project:** Two-Dimensional Dirac Bilayers with Non-Abelian Prime-Channel Gauge Fields on T^2_{L_k}: Yang–Mills Curvature, Spin-Layer Chiral Symmetry, and Class AIII Spectral Transitions (Paper 5)  
 **Copyright:** © 2026 Benjamin Edward Gray  
