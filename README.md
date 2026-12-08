@@ -2,7 +2,7 @@
 
 **Author:** Benjamin Edward Gray (Independent Researcher, Missouri, USA)  
 **Contact:** graybenjamin217@gmail.com  
-**Preprint (Zenodo):** https://doi.org/10.5281/zenodo.<PAPER_5_ZENODO_DOI>
+**Preprint (Zenodo):** https://doi.org/10.5281/zenodo.24964003
 
 ---
 
